@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <parent>
+        <groupId>com.ydata.aicoding</groupId>
+        <artifactId>ydata-ai-coding-java</artifactId>
+        <version>1.0.0-SNAPSHOT</version>
+        <relativePath>../pom.xml</relativePath>
+    </parent>
+
+    <artifactId>lab05-reconciliation-low-mem</artifactId>
+    <name>Lab 05 - Low-Memory Bill Reconciliation &amp; Bounded Webhook Dispatcher</name>
+    <description>External hash-partitioned CSV reconciliation under -Xmx128m and bounded backpressure webhook dispatcher with graceful shutdown</description>
+
+    <properties>
+        <lab.jvm.args>-Xmx128m</lab.jvm.args>
+    </properties>
+</project>

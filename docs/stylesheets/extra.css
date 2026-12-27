@@ -1,0 +1,105 @@
+/* ===== 课堂投屏增强样式 ===== */
+
+/* 默认阅读态也适当放宽内容区，方便代码与表格展示 */
+.md-grid {
+  max-width: 78rem;
+}
+
+/* 代码块更清晰 */
+.md-typeset pre > code {
+  font-size: 0.86rem;
+  line-height: 1.55;
+}
+
+/* 表格更适合投影仪观看 */
+.md-typeset table:not([class]) {
+  font-size: 0.88rem;
+}
+
+.md-typeset table:not([class]) th {
+  font-weight: 700;
+}
+
+/* 折叠答案块突出提示（防止课堂提前剧透，点击展开） */
+.md-typeset details.success,
+.md-typeset details.warning,
+.md-typeset details.tip,
+.md-typeset details.example {
+  border-width: 1.5px;
+}
+
+/* ===== 投屏模式（按 P 或点击右下角按钮开启） ===== */
+body.presentation-mode .md-sidebar--primary,
+body.presentation-mode .md-sidebar--secondary {
+  display: none !important;
+}
+
+body.presentation-mode .md-grid {
+  max-width: 92vw !important;
+}
+
+body.presentation-mode .md-content {
+  margin: 0 auto !important;
+  max-width: 1280px !important;
+}
+
+body.presentation-mode .md-typeset {
+  font-size: 1.18rem !important;
+  line-height: 1.75 !important;
+}
+
+body.presentation-mode .md-typeset h1 {
+  font-size: 2.3rem !important;
+  margin-bottom: 1rem !important;
+}
+
+body.presentation-mode .md-typeset h2 {
+  font-size: 1.75rem !important;
+  margin-top: 2rem !important;
+  border-bottom: 2px solid var(--md-primary-fg-color);
+  padding-bottom: 0.3rem;
+}
+
+body.presentation-mode .md-typeset h3 {
+  font-size: 1.38rem !important;
+}
+
+body.presentation-mode .md-typeset pre > code {
+  font-size: 1.02rem !important;
+  line-height: 1.6 !important;
+}
+
+body.presentation-mode .md-typeset table:not([class]) {
+  font-size: 1.05rem !important;
+}
+
+/* 右下角悬浮投屏切换按钮 */
+.presentation-toggle-btn {
+  position: fixed;
+  right: 1.25rem;
+  bottom: 1.25rem;
+  z-index: 999;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.55rem 0.95rem;
+  border: none;
+  border-radius: 999px;
+  background: var(--md-primary-fg-color);
+  color: #fff;
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.22);
+  transition: transform 0.15s ease, opacity 0.15s ease;
+  opacity: 0.9;
+}
+
+.presentation-toggle-btn:hover {
+  transform: translateY(-2px);
+  opacity: 1;
+}
+
+body.presentation-mode .presentation-toggle-btn {
+  background: var(--md-accent-fg-color);
+}

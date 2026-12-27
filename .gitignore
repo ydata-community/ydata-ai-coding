@@ -1,0 +1,21 @@
+# Maven & Java
+target/
+*.class
+*.jar
+*.war
+*.log
+hs_err_pid*
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.DS_Store
+
+# MkDocs build
+site/
+
+# Python / Go future
+__pycache__/
+.venv/
+*.pyc

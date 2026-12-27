@@ -1,0 +1,85 @@
+site_name: YData AI Coding 后端社招专题
+site_description: 面向 1–5 年工作经验后端工程师的 AI Coding 面试与实战专题课（Java 8 起步，覆盖建模、并发、排障、计费、低内存调优与架构演进）
+site_url: https://ydata-community.github.io/ydata-ai-coding/
+repo_url: https://github.com/ydata-community/ydata-ai-coding
+repo_name: ydata-community/ydata-ai-coding
+edit_uri: edit/main/docs/
+
+theme:
+  name: material
+  language: zh
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.expand
+    - navigation.top
+    - navigation.footer
+    - search.highlight
+    - search.suggest
+    - content.code.copy
+    - content.tabs.link
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: deep orange
+      toggle:
+        icon: material/brightness-7
+        name: 切换到深色模式
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: deep orange
+      toggle:
+        icon: material/brightness-4
+        name: 切换到浅色模式
+
+extra_css:
+  - stylesheets/extra.css
+
+extra_javascript:
+  - javascripts/presentation.js
+
+nav:
+  - 专题导览:
+      - 课程首页: index.md
+      - 第 0 讲 · 方法论与评分标准: 00-methodology.md
+  - 实战题目（1–6 讲）:
+      - 第 1 讲 · 状态机与幂等接口: 01-order-state-machine.md
+      - 第 2 讲 · 秒杀并发与事务锁陷阱: 02-seckill-concurrency.md
+      - 第 3 讲 · 存量异步服务排障: 03-async-bug-triage.md
+      - 第 4 讲 · 复杂计费与退款分摊: 04-pricing-refund-engine.md
+      - 第 5 讲 · 低内存 SLA 账单对账: 05-reconciliation-low-mem.md
+      - 第 6 讲 · 需求演进与聚合网关: 06-resilient-gateway.md
+  - 速查与手册:
+      - 附录 A · Java AI 十大暗坑速查: appendix-java-pitfalls.md
+      - 附录 B · 讲师投屏与 Demo 手册: appendix-instructor-guide.md
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - pymdownx.details
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.mark
+  - tables
+  - toc:
+      permalink: true
+      toc_depth: 3
+
+extra:
+  generator: false
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/ydata-community/ydata-ai-coding
+
+copyright: YData Community · 做 AI 的 Tech Lead，而不是 Prompt 复制机

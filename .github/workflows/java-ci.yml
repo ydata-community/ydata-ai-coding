@@ -1,0 +1,26 @@
+name: Java 8 Labs CI
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "java/**"
+      - ".github/workflows/java-ci.yml"
+  pull_request:
+    paths:
+      - "java/**"
+
+jobs:
+  test-solutions:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Set up JDK 8
+        uses: actions/setup-java@v4
+        with:
+          java-version: "8"
+          distribution: "temurin"
+          cache: "maven"
+      - name: Run all reference solution acceptance tests
+        working-directory: java
+        run: mvn -B test -Dlab.mode=solution
